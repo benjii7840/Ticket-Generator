@@ -1,0 +1,150 @@
+/* Regular */
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('./assets/fonts/static/Inconsolata-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-size: smaller;
+}
+
+/* Medium */
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('./assets/fonts/static/Inconsolata-Medium.ttf');
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* Bold */
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('./assets/fonts/static/Inconsolata-Bold.ttf');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Extra Bold */
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('./assets/fonts/static/Inconsolata-ExtraBold.ttf');
+  font-weight: 800;
+  font-style: normal;
+}
+
+
+
+
+body {
+  background-image: url('assets/images/background-desktop.png');
+  
+  background-blend-mode: overlay;
+  background-repeat: no-repeat;
+  margin: 0;
+  min-height: 100vh;  
+}
+.page {
+  position: relative;
+  min-height: 100vh;
+  z-index: 1;
+  justify-items: center;
+  
+
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background-image:
+    url("assets/images/pattern-lines.svg"),
+    url("assets/images/pattern-circle.svg"),
+    url("assets/images/pattern-squiggly-line-bottom-desktop.svg"),
+    url("assets/images/pattern-squiggly-line-top.svg");
+
+  background-repeat: no-repeat;
+  background-position:
+    center center,
+    center center,
+    left bottom,
+    right top;
+
+  opacity: 1;
+  z-index: 0;
+}
+
+
+h1 {
+  color: white;
+  font-family: 'Inconsolata', monospace;
+  font-weight: 800;
+}
+
+h2 {
+  color: whitesmoke;
+  size: small;
+  font-family: 'Inconsolata', monospace;
+  font-weight: 100;
+  font-size: medium;
+}
+h3 {
+  color: white;
+}
+
+input {
+  width: 380px;
+  height: 30px;
+  border-radius: 5px;
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 10px;
+  outline: none;
+  color: white;
+  display: block;
+  margin-top: 15px;
+  
+}
+
+.drop-zone {
+  border: 3px dashed #ccc;
+  border-radius: 10px;
+  padding: 50px;
+  text-align: center;
+  color: white;
+  width: 300px;
+}
+
+.drop-zone:hover {
+  border-color: rgb(140, 140, 255);
+  background-color: black;
+}
+
+button {
+  width: 400px;
+  margin-top: 30px;
+  height: 40px;
+  background-color: rgb(250, 98, 43);
+  border-radius: 10px;
+}
+
+button:hover{
+  color: white;
+  cursor: pointer;
+}
+
+#uploadBtn {
+  background-color: rgb(140, 140, 255);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 200px;
+}
+
+#uploadBtn:hover {
+  background-color: rgb(100, 100, 255);
+}
+

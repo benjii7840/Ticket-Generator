@@ -1,0 +1,180 @@
+/* Fonts */
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('./assets/fonts/static/Inconsolata-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('./assets/fonts/static/Inconsolata-Medium.ttf');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('./assets/fonts/static/Inconsolata-Bold.ttf');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('./assets/fonts/static/Inconsolata-ExtraBold.ttf');
+  font-weight: 800;
+  font-style: normal;
+}
+
+/* Body */
+body {
+  background-image: url('assets/images/background-desktop.png');
+  background-blend-mode: overlay;
+  background-repeat: no-repeat;
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inconsolata', monospace;
+  margin-top: 20px;
+}
+
+.page1 {
+  position: relative;
+  min-height: 100vh;
+  z-index: 1;
+  justify-items: center;
+}
+
+.page1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    url("assets/images/pattern-lines.svg"),
+    url("assets/images/pattern-circle.svg"),
+    url("assets/images/pattern-squiggly-line-bottom-desktop.svg"),
+    url("assets/images/pattern-squiggly-line-top.svg");
+  background-repeat: no-repeat;
+  background-position:
+    center center,
+    center center,
+    left bottom,
+    right top;
+  opacity: 1;
+  z-index: 0;
+}
+
+/* Headings */
+h1 {
+  color: white;
+  font-weight: 800;
+  text-align: center;
+}
+
+h2 {
+  color: whitesmoke;
+  font-weight: 100;
+  font-size: medium;
+}
+
+h3 {
+  color: white;
+}
+
+.ticket {
+  color: white;
+  text-align: center;
+}
+
+/* Ticket container */
+.ticket-container {
+  position: relative;
+  width: 700px;
+  margin: 30px auto;
+}
+
+/* Ticket logo */
+.ticket-logo {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  width: 200px;
+  height: auto;
+  z-index: 10;
+}
+
+/* Ticket background */
+.image {
+  width: 90%;
+  height: auto;
+  display: block;
+}
+
+/* Date & location */
+#date, #location {
+  position: absolute;
+  color: white;
+  font-weight: bold;
+  z-index: 10;
+}
+
+#date { top: 50px; left: 80px; }
+#location { top: 80px; left: 80px; }
+
+/*  User block (photo + name + github) */
+.user-block {
+  position: absolute;
+  bottom: 30px;
+  left: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  z-index: 10;
+}
+
+.user-photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.photo-name {
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+  margin: 0 0 5px 0; /* space below name */
+}
+
+/* GitHub row */
+.github-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.github-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.github-text {
+  font-size: 18px;
+  color: #ccc;
+}
+
+#generator {
+  position: absolute;
+  top: 30px;       /* adjust vertical position */
+  right: 120px;     /* distance from the right edge of ticket */
+  font-size: 30px;
+  font-weight: bold;
+  color: orange;
+  font-family: 'Inconsolata', monospace;
+  z-index: 10;
+ 
+}

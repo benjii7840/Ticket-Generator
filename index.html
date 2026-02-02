@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>Confrence Ticket Generator</title>
+</head>
+<body>
+  <div class="page">
+    <div>
+    <nav>
+      <img src="assets/images/logo-full.svg">
+    </nav>
+  </div>
+  <div>
+    <h1 style="text-align: center;">
+      Your Journey to Coding Conf <br>
+      2025 Starts Here
+    </h1>
+    <h2>Secure your spot at next years biggest coding confrence</h2>
+  </div>
+  <div>
+    <div class="drop-zone">
+      <p id="drop">Drag & Drop files here</p>
+        <p>or</p>
+      <input type="file" id="fileInput" accept="image/*" style="display: none;">
+      <button type="button" id="uploadBtn" class="button1">Browse Files</button>
+      <p id="dropError" style="display: none; color: red;">
+       File too large. Please upload a photo under 500kb!
+      </p>
+    </div>
+    <div>
+      <h3>Full Name</h3>
+      <input type="text" id="name" required>
+      <p id="nameError" style="display: none; color: red;">
+        This field is required!
+      </p>
+      <h3>Email Address</h3>
+      <input type="text" id="email" placeholder="example@gmail.com" required>
+      <p id="emailError" style="display: none; color: red;">
+        Please Enter a Valid Email Address!
+      </p>
+      <h3>Git Hub Username</h3>
+      <input placeholder="@YourUsername" id="Git" type="text" required>
+      <p id="usernameError" style="display: none; color: red;">
+        This field is required!
+      </p>
+    </div>
+  </div>
+  <div>
+    <button id="submitBtn">Generate My Ticket</button>
+  </div>
+ </div> 
+  <script src="index.js"></script>
+</body>
+</html>

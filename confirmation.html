@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="confirmation.css">
+  <title>Confirmation Ticket</title>
+</head>
+<body>
+  <div class="page1">
+    <nav>
+      <img srcset="assets/images/logo-full.svg" alt="Logo">
+    </nav>
+
+    <h1 id="heading"></h1>
+    <p id="congratsMessage" class="ticket"></p>
+  
+    <!-- Ticket container with everything positioned inside -->
+    <div class="ticket-container">
+      <!-- Ticket background SVG -->
+      <img class="image" src="assets/images/pattern-ticket.svg" alt="Ticket Background">
+
+      <!-- Ticket logo -->
+      <img class="ticket-logo" src="assets/images/logo-full.svg" alt="Logo">
+
+      <!-- Date and location -->
+      <p id="date"></p>
+      <p id="location"></p>
+
+      <!-- User photo + name + GitHub -->
+      <div class="user-block">
+        <img id="userPhoto" class="user-photo" alt="User Photo">
+        <div class="user-details">
+          <p id="username" class="photo-name"></p>
+          <div class="github-row">
+            <img src="assets/images/icon-github.svg" class="github-icon" alt="GitHub Icon">
+            <span id="userGithub" class="github-text"></span>
+            
+          </div>
+        </div>
+      </div>
+      <p id="generator" class="generator"></p>
+    </div>
+  </div>
+
+  <script src="confirmation.js"></script>
+</body>
+</html>
